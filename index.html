@@ -11,9 +11,11 @@
   .bar a{color:#bdbdbd;text-decoration:none}
   .bar a:hover{color:#fff}
   iframe{position:fixed;left:0;top:48px;width:100%;height:calc(100% - 48px);border:0;display:block}
+  .framed .bar{display:none}.framed iframe{top:0;height:100%}
 </style>
 </head>
 <body>
+  <script>if(window.self!==window.top)document.documentElement.classList.add("framed")</script>
   <div class="bar">
     <a href="https://leejoobin.github.io/portfolio/">← Portfolio</a>
     <span>Typography</span>
